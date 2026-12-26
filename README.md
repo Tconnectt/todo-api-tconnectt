@@ -41,6 +41,7 @@ plan, the service may sleep when idle and take a short time to wake up.
 
 | Method | Path | Description |
 | --- | --- | --- |
+| `GET` | `/` | Check that the API is running and see route hints |
 | `GET` | `/todos` | List all todos |
 | `GET` | `/todos/:id` | Get a todo by ID |
 | `POST` | `/todos` | Create a todo |

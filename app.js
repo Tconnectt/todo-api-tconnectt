@@ -12,6 +12,13 @@ let todos = [
   { id: 2, task: 'Deploy API (today!)', completed: true },
 ];
 
+app.get('/', (req, res) =>
+  res.status(200).json({
+    message: 'Todo API is running',
+    endpoints: { todos: '/todos', todo: '/todos/:id' },
+  })
+);
+
 // GET All
 app.get('/todos', (req, res) => res.status(200).json(todos));
 
